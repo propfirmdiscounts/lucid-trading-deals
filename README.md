@@ -53,7 +53,7 @@ Total deals tracked: **25**
 |---|---|---|---|---|---|
 | 2026-11-06 | Lucid Trading: 35% Off All Plans, 40% Bundled (code PFD) | 35% off | 2026-11-06 17:00 (ended) | Flash Sale | [View Deal](https://propfirmdiscount.com/deals/lucid-trading/lucid-trading-35-off-all-plans-concrete-day/) |
 | 2026-11-03 | Lucid Trading: 30% Off All LucidDaily Plans - Lower Plan Prices (code PFD) | 30% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/lucid-trading/lucid-trading-30-off-all-luciddaily-plans/) |
-| 2026-10-27 | Lucid Trading: 30% Off Every Account When DLL Is Switched On (code PFD) | 30% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/lucid-trading/lucid-trading-30-off-all-accounts-dll-on/) |
+| 2026-10-27 | Lucid Trading: 30% Off Every Account When DLL Is Switched On (code PFD) | 30% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/lucid-trading/lucid-trading-30-off-all-accounts-dll-on/) |
 | 2026-10-19 | Lucid Trading: Any DLL-On Account at 40% Off - Weigh the Entry Cost Saving (code PFD) | 40% off | 2026-10-23 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/lucid-trading/lucid-trading-40-off-dll-on-demand-payouts/) |
 | 2026-05-18 | Lucid Trading: 50% Off Challenge Pricing For All Evaluation Models (code PFD) | 50% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/lucid-trading/50-percent-off-all-accounts/) |
 | 2026-03-27 | Lucid Trading: 40% Off All Evaluation Purchase Costs (code PFD) | 40% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/lucid-trading/lucid-trading-40-off-any-evaluation/) |
