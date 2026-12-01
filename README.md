@@ -1,6 +1,6 @@
 # Lucid Trading Discount Code, Deals History & Dataset
 
-As of November 2026, the verified Lucid Trading discount code is PFD — 35% OFF, which can be applied on the checkout page anytime. The newest is "35% Off All Plans, 40% Bundled (code PFD)".
+As of December 2026, the verified Lucid Trading discount code is PFD — 35% OFF, which can be applied on the checkout page anytime. The newest is "35% Off All Plans, 40% Bundled (code PFD)".
 
 > Lucid Trading is a funded firm that helps futures traders practice their strategies, improve risk management, and build capital as they prepare to trade in live markets. The team at Lucid Trading feels that there is an opportunity to merge elements from the new funded firms and old-school proprietary trading desks. Funded firms are an excellent starting point for aspiring traders. However, once they have proven they are ready for live markets, they need to be supported more in the way a traditional prop desk. Lucid Trading’s goal is to provide a clear path forward through all these phases.
 >
@@ -10,7 +10,7 @@ As of November 2026, the verified Lucid Trading discount code is PFD — 35% OFF
 - Discount: 35% off (what the code takes off the firm's newest deal; it applies to every Lucid Trading deal, whatever form that deal is stated in)
 - Valid: Standing code — no published expiry date
 - Last deal published: 2026-11-06
-- Trustpilot: [4.5/5 (8974 reviews)](https://www.trustpilot.com/review/lucidtrading.com)
+- Trustpilot: [4.5/5 (8982 reviews)](https://www.trustpilot.com/review/lucidtrading.com)
 - GitHub repository: [Lucid Trading Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/lucid-trading-deals)
 - Activate: [Activate Lucid Trading Discount Code](https://propfirmdiscount.com/go/lucidtrading)
 - Firm page: [Lucid Trading Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/lucid-trading/)
