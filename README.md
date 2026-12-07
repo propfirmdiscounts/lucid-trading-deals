@@ -1,13 +1,13 @@
 # Lucid Trading Discount Code, Deals History & Dataset
 
-As of December 2026, the verified Lucid Trading discount code is PFD — 35% OFF, which can be applied on the checkout page anytime. The newest is "35% Off All Plans, 40% Bundled (code PFD)".
+As of December 2026, the verified Lucid Trading discount code is PFD — 30% OFF, which can be applied on the checkout page anytime. The newest is "35% Off All Plans, 40% Bundled (code PFD)".
 
 > Lucid Trading is a funded firm that helps futures traders practice their strategies, improve risk management, and build capital as they prepare to trade in live markets. The team at Lucid Trading feels that there is an opportunity to merge elements from the new funded firms and old-school proprietary trading desks. Funded firms are an excellent starting point for aspiring traders. However, once they have proven they are ready for live markets, they need to be supported more in the way a traditional prop desk. Lucid Trading’s goal is to provide a clear path forward through all these phases.
 >
 > — Lucid Trading, in its own description on [its Trustpilot profile](https://www.trustpilot.com/review/lucidtrading.com)
 
 - Code: PFD
-- Discount: 35% off (what the code takes off the firm's newest deal; it applies to every Lucid Trading deal, whatever form that deal is stated in)
+- Discount: 30% off (what the code takes off the firm's newest deal; it applies to every Lucid Trading deal, whatever form that deal is stated in)
 - Valid: Standing code — no published expiry date
 - Last deal published: 2026-11-06
 - Trustpilot: [4.5/5 (9239 reviews)](https://www.trustpilot.com/review/lucidtrading.com)
@@ -31,7 +31,7 @@ As of December 2026, the verified Lucid Trading discount code is PFD — 35% OFF
 
 **What is the Lucid Trading discount code?**
 
-PFD. It is verified by PropFirmDiscount.com and takes 35% off Lucid Trading challenges and accounts.
+PFD. It is verified by PropFirmDiscount.com and takes 30% off Lucid Trading challenges and accounts.
 
 **Does the Lucid Trading discount code expire?**
 
