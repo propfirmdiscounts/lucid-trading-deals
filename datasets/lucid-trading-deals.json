@@ -1,7 +1,7 @@
 [
   {
     "deal_id": 13168,
-    "title": "35% Off All Plans, 40% Bundled (code PFD)",
+    "title": "35% Off All Plans, 40% Bundled",
     "offer_type": "coupon",
     "discount_value": "35%",
     "scope": [
@@ -14,16 +14,14 @@
     "post_url": "https://propfirmdiscount.com/deals/lucid-trading/lucid-trading-35-off-all-plans-concrete-day/",
     "prop_firm": "Lucid Trading",
     "prop_firm_slug": "lucid-trading",
-    "standing_code": "PFD",
-    "standing_discount": "30%",
-    "activation_link": "https://propfirmdiscount.com/go/lucidtrading",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/lucid-trading/",
-    "code": "PFD",
-    "code_state": "standing"
+    "standing_code": null,
+    "standing_discount": null,
+    "activation_link": "",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/lucid-trading/"
   },
   {
     "deal_id": 13128,
-    "title": "30% Off All LucidDaily Plans - Lower Plan Prices (code PFD)",
+    "title": "30% Off All LucidDaily Plans - Lower Plan Prices",
     "offer_type": "coupon",
     "discount_value": "30%",
     "scope": [
@@ -36,16 +34,14 @@
     "post_url": "https://propfirmdiscount.com/deals/lucid-trading/lucid-trading-30-off-all-luciddaily-plans/",
     "prop_firm": "Lucid Trading",
     "prop_firm_slug": "lucid-trading",
-    "standing_code": "PFD",
-    "standing_discount": "30%",
-    "activation_link": "https://propfirmdiscount.com/go/lucidtrading",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/lucid-trading/",
-    "code": "PFD",
-    "code_state": "standing"
+    "standing_code": null,
+    "standing_discount": null,
+    "activation_link": "",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/lucid-trading/"
   },
   {
     "deal_id": 13042,
-    "title": "30% Off Every Account When DLL Is Switched On (code PFD)",
+    "title": "30% Off Every Account When DLL Is Switched On",
     "offer_type": "coupon",
     "discount_value": "30%",
     "scope": [
@@ -58,16 +54,14 @@
     "post_url": "https://propfirmdiscount.com/deals/lucid-trading/lucid-trading-30-off-all-accounts-dll-on/",
     "prop_firm": "Lucid Trading",
     "prop_firm_slug": "lucid-trading",
-    "standing_code": "PFD",
-    "standing_discount": "30%",
-    "activation_link": "https://propfirmdiscount.com/go/lucidtrading",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/lucid-trading/",
-    "code": "PFD",
-    "code_state": "standing"
+    "standing_code": null,
+    "standing_discount": null,
+    "activation_link": "",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/lucid-trading/"
   },
   {
     "deal_id": 12934,
-    "title": "Any DLL-On Account at 40% Off - Weigh the Entry Cost Saving (code PFD)",
+    "title": "Any DLL-On Account at 40% Off - Weigh the Entry Cost Saving",
     "offer_type": "coupon",
     "discount_value": "40%",
     "scope": [
@@ -80,16 +74,14 @@
     "post_url": "https://propfirmdiscount.com/deals/lucid-trading/lucid-trading-40-off-dll-on-demand-payouts/",
     "prop_firm": "Lucid Trading",
     "prop_firm_slug": "lucid-trading",
-    "standing_code": "PFD",
-    "standing_discount": "30%",
-    "activation_link": "https://propfirmdiscount.com/go/lucidtrading",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/lucid-trading/",
-    "code": "PFD",
-    "code_state": "standing"
+    "standing_code": null,
+    "standing_discount": null,
+    "activation_link": "",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/lucid-trading/"
   },
   {
     "deal_id": 11961,
-    "title": "50% Off Challenge Pricing For All Evaluation Models (code PFD)",
+    "title": "50% Off Challenge Pricing For All Evaluation Models",
     "offer_type": "coupon",
     "discount_value": "50%",
     "scope": [
@@ -102,16 +94,14 @@
     "post_url": "https://propfirmdiscount.com/deals/lucid-trading/50-percent-off-all-accounts/",
     "prop_firm": "Lucid Trading",
     "prop_firm_slug": "lucid-trading",
-    "standing_code": "PFD",
-    "standing_discount": "30%",
-    "activation_link": "https://propfirmdiscount.com/go/lucidtrading",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/lucid-trading/",
-    "code": "PFD",
-    "code_state": "standing"
+    "standing_code": null,
+    "standing_discount": null,
+    "activation_link": "",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/lucid-trading/"
   },
   {
     "deal_id": 11729,
-    "title": "40% Off All Evaluation Purchase Costs (code PFD)",
+    "title": "40% Off All Evaluation Purchase Costs",
     "offer_type": "coupon",
     "discount_value": "40%",
     "scope": [
@@ -124,16 +114,14 @@
     "post_url": "https://propfirmdiscount.com/deals/lucid-trading/lucid-trading-40-off-any-evaluation/",
     "prop_firm": "Lucid Trading",
     "prop_firm_slug": "lucid-trading",
-    "standing_code": "PFD",
-    "standing_discount": "30%",
-    "activation_link": "https://propfirmdiscount.com/go/lucidtrading",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/lucid-trading/",
-    "code": "PFD",
-    "code_state": "standing"
+    "standing_code": null,
+    "standing_discount": null,
+    "activation_link": "",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/lucid-trading/"
   },
   {
     "deal_id": 11450,
-    "title": "Buy 3 Pro Accounts Get 1 Free Pro Account Reset (code PFD)",
+    "title": "Buy 3 Pro Accounts Get 1 Free Pro Account Reset",
     "offer_type": "coupon",
     "discount_value": "Buy 3 Get 1",
     "scope": [
@@ -146,16 +134,14 @@
     "post_url": "https://propfirmdiscount.com/deals/lucid-trading/lucid-trading-buy-3-pro-accounts-free-reset/",
     "prop_firm": "Lucid Trading",
     "prop_firm_slug": "lucid-trading",
-    "standing_code": "PFD",
-    "standing_discount": "30%",
-    "activation_link": "https://propfirmdiscount.com/go/lucidtrading",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/lucid-trading/",
-    "code": "PFD",
-    "code_state": "standing"
+    "standing_code": null,
+    "standing_discount": null,
+    "activation_link": "",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/lucid-trading/"
   },
   {
     "deal_id": 11320,
-    "title": "40% Reduction on All Challenge Pricing (code PFD)",
+    "title": "40% Reduction on All Challenge Pricing",
     "offer_type": "coupon",
     "discount_value": "40%",
     "scope": [
@@ -168,16 +154,14 @@
     "post_url": "https://propfirmdiscount.com/deals/lucid-trading/lucid-trading-40-off-evaluations/",
     "prop_firm": "Lucid Trading",
     "prop_firm_slug": "lucid-trading",
-    "standing_code": "PFD",
-    "standing_discount": "30%",
-    "activation_link": "https://propfirmdiscount.com/go/lucidtrading",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/lucid-trading/",
-    "code": "PFD",
-    "code_state": "standing"
+    "standing_code": null,
+    "standing_discount": null,
+    "activation_link": "",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/lucid-trading/"
   },
   {
     "deal_id": 11219,
-    "title": "50% Off Evaluation Accounts (code PFD)",
+    "title": "50% Off Evaluation Accounts",
     "offer_type": "coupon",
     "discount_value": "50%",
     "scope": [
@@ -190,16 +174,14 @@
     "post_url": "https://propfirmdiscount.com/deals/lucid-trading/lucid-trading-50-off-evaluations/",
     "prop_firm": "Lucid Trading",
     "prop_firm_slug": "lucid-trading",
-    "standing_code": "PFD",
-    "standing_discount": "30%",
-    "activation_link": "https://propfirmdiscount.com/go/lucidtrading",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/lucid-trading/",
-    "code": "PFD",
-    "code_state": "standing"
+    "standing_code": null,
+    "standing_discount": null,
+    "activation_link": "",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/lucid-trading/"
   },
   {
     "deal_id": 10755,
-    "title": "40% Discount on Evaluation Account Entry Costs (code PFD)",
+    "title": "40% Discount on Evaluation Account Entry Costs",
     "offer_type": "coupon",
     "discount_value": "40%",
     "scope": [
@@ -212,16 +194,14 @@
     "post_url": "https://propfirmdiscount.com/deals/lucid-trading/lucid-trading-40-off-evaluation-promo/",
     "prop_firm": "Lucid Trading",
     "prop_firm_slug": "lucid-trading",
-    "standing_code": "PFD",
-    "standing_discount": "30%",
-    "activation_link": "https://propfirmdiscount.com/go/lucidtrading",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/lucid-trading/",
-    "code": "PFD",
-    "code_state": "standing"
+    "standing_code": null,
+    "standing_discount": null,
+    "activation_link": "",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/lucid-trading/"
   },
   {
     "deal_id": 10719,
-    "title": "LucidBlack Launch: 40% OFF Challenge Pricing from $78 (code PFD)",
+    "title": "LucidBlack Launch: 40% OFF Challenge Pricing from $78",
     "offer_type": "coupon",
     "discount_value": "40%",
     "scope": [
@@ -234,16 +214,14 @@
     "post_url": "https://propfirmdiscount.com/deals/lucid-trading/lucid-trading-lucidblack-launch-40-percent-off/",
     "prop_firm": "Lucid Trading",
     "prop_firm_slug": "lucid-trading",
-    "standing_code": "PFD",
-    "standing_discount": "30%",
-    "activation_link": "https://propfirmdiscount.com/go/lucidtrading",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/lucid-trading/",
-    "code": "PFD",
-    "code_state": "standing"
+    "standing_code": null,
+    "standing_discount": null,
+    "activation_link": "",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/lucid-trading/"
   },
   {
     "deal_id": 10645,
-    "title": "Deal: 35% Off 25K-50K Accounts and 30% Off Site-Wide (code PFD)",
+    "title": "Deal: 35% Off 25K-50K Accounts and 30% Off Site-Wide",
     "offer_type": "coupon",
     "discount_value": "35%",
     "scope": [
@@ -256,16 +234,14 @@
     "post_url": "https://propfirmdiscount.com/deals/lucid-trading/lucid-trading-deal-35-off-25k-50k-accounts-and-30-off-site-wide/",
     "prop_firm": "Lucid Trading",
     "prop_firm_slug": "lucid-trading",
-    "standing_code": "PFD",
-    "standing_discount": "30%",
-    "activation_link": "https://propfirmdiscount.com/go/lucidtrading",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/lucid-trading/",
-    "code": "PFD",
-    "code_state": "standing"
+    "standing_code": null,
+    "standing_discount": null,
+    "activation_link": "",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/lucid-trading/"
   },
   {
     "deal_id": 10294,
-    "title": "20k Member Celebration: 40% OFF + Giveaway (code PFD)",
+    "title": "20k Member Celebration: 40% OFF + Giveaway",
     "offer_type": "coupon",
     "discount_value": "40%",
     "scope": [
@@ -278,16 +254,14 @@
     "post_url": "https://propfirmdiscount.com/deals/lucid-trading/lucid-trading-20k-member-celebration-40-off/",
     "prop_firm": "Lucid Trading",
     "prop_firm_slug": "lucid-trading",
-    "standing_code": "PFD",
-    "standing_discount": "30%",
-    "activation_link": "https://propfirmdiscount.com/go/lucidtrading",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/lucid-trading/",
-    "code": "PFD",
-    "code_state": "standing"
+    "standing_code": null,
+    "standing_discount": null,
+    "activation_link": "",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/lucid-trading/"
   },
   {
     "deal_id": 10153,
-    "title": "Sale: Up to 35% OFF Flex & Pro Evaluations (code PFD)",
+    "title": "Sale: Up to 35% OFF Flex & Pro Evaluations",
     "offer_type": "coupon",
     "discount_value": "35%",
     "scope": [
@@ -300,16 +274,14 @@
     "post_url": "https://propfirmdiscount.com/deals/lucid-trading/lucid-trading-sale-35-off-flex-pro/",
     "prop_firm": "Lucid Trading",
     "prop_firm_slug": "lucid-trading",
-    "standing_code": "PFD",
-    "standing_discount": "30%",
-    "activation_link": "https://propfirmdiscount.com/go/lucidtrading",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/lucid-trading/",
-    "code": "PFD",
-    "code_state": "standing"
+    "standing_code": null,
+    "standing_discount": null,
+    "activation_link": "",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/lucid-trading/"
   },
   {
     "deal_id": 10104,
-    "title": "LucidFlex Launch: 40% Off + Free Reset Promo (code PFD)",
+    "title": "LucidFlex Launch: 40% Off + Free Reset Promo",
     "offer_type": "coupon",
     "discount_value": "40%",
     "scope": [
@@ -322,16 +294,14 @@
     "post_url": "https://propfirmdiscount.com/deals/lucid-trading/lucid-trading-lucidflex-launch-40-off-promo/",
     "prop_firm": "Lucid Trading",
     "prop_firm_slug": "lucid-trading",
-    "standing_code": "PFD",
-    "standing_discount": "30%",
-    "activation_link": "https://propfirmdiscount.com/go/lucidtrading",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/lucid-trading/",
-    "code": "PFD",
-    "code_state": "standing"
+    "standing_code": null,
+    "standing_discount": null,
+    "activation_link": "",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/lucid-trading/"
   },
   {
     "deal_id": 10105,
-    "title": "Fall Sale: 40% Off Select Accounts + 30% Off Everything Else (code PFD)",
+    "title": "Fall Sale: 40% Off Select Accounts + 30% Off Everything Else",
     "offer_type": "coupon",
     "discount_value": "40%",
     "scope": [
@@ -344,16 +314,14 @@
     "post_url": "https://propfirmdiscount.com/deals/lucid-trading/lucid-trading-fall-sale-40-off/",
     "prop_firm": "Lucid Trading",
     "prop_firm_slug": "lucid-trading",
-    "standing_code": "PFD",
-    "standing_discount": "30%",
-    "activation_link": "https://propfirmdiscount.com/go/lucidtrading",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/lucid-trading/",
-    "code": "PFD",
-    "code_state": "standing"
+    "standing_code": null,
+    "standing_discount": null,
+    "activation_link": "",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/lucid-trading/"
   },
   {
     "deal_id": 10106,
-    "title": "Flash Sale: 50% OFF Account Resets (code PFD)",
+    "title": "Flash Sale: 50% OFF Account Resets",
     "offer_type": "deal",
     "discount_value": "50%",
     "scope": [
@@ -366,16 +334,14 @@
     "post_url": "https://propfirmdiscount.com/deals/lucid-trading/lucid-trading-flash-sale-50-off-resets/",
     "prop_firm": "Lucid Trading",
     "prop_firm_slug": "lucid-trading",
-    "standing_code": "PFD",
-    "standing_discount": "30%",
-    "activation_link": "https://propfirmdiscount.com/go/lucidtrading",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/lucid-trading/",
-    "code": "PFD",
-    "code_state": "standing"
+    "standing_code": null,
+    "standing_discount": null,
+    "activation_link": "",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/lucid-trading/"
   },
   {
     "deal_id": 10107,
-    "title": "Launch Sale: 35% - 40% Off Direct & Test Accounts (code PFD)",
+    "title": "Launch Sale: 35% - 40% Off Direct & Test Accounts",
     "offer_type": "coupon",
     "discount_value": "40%",
     "scope": [
@@ -388,16 +354,14 @@
     "post_url": "https://propfirmdiscount.com/deals/lucid-trading/lucid-trading-launch-sale-40-off/",
     "prop_firm": "Lucid Trading",
     "prop_firm_slug": "lucid-trading",
-    "standing_code": "PFD",
-    "standing_discount": "30%",
-    "activation_link": "https://propfirmdiscount.com/go/lucidtrading",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/lucid-trading/",
-    "code": "PFD",
-    "code_state": "standing"
+    "standing_code": null,
+    "standing_discount": null,
+    "activation_link": "",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/lucid-trading/"
   },
   {
     "deal_id": 10108,
-    "title": "NinjaTrader Launch: 50% OFF Direct & Test Accounts (code PFD)",
+    "title": "NinjaTrader Launch: 50% OFF Direct & Test Accounts",
     "offer_type": "coupon",
     "discount_value": "50%",
     "scope": [
@@ -410,16 +374,14 @@
     "post_url": "https://propfirmdiscount.com/deals/lucid-trading/lucid-trading-ninjatrader-launch-50-off/",
     "prop_firm": "Lucid Trading",
     "prop_firm_slug": "lucid-trading",
-    "standing_code": "PFD",
-    "standing_discount": "30%",
-    "activation_link": "https://propfirmdiscount.com/go/lucidtrading",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/lucid-trading/",
-    "code": "PFD",
-    "code_state": "standing"
+    "standing_code": null,
+    "standing_discount": null,
+    "activation_link": "",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/lucid-trading/"
   },
   {
     "deal_id": 11084,
-    "title": "50% Discount on Evaluation Resets Ends August 28 (code PFD)",
+    "title": "50% Discount on Evaluation Resets Ends August 28",
     "offer_type": "coupon",
     "discount_value": "50%",
     "scope": [
@@ -432,16 +394,14 @@
     "post_url": "https://propfirmdiscount.com/deals/lucid-trading/lucid-trading-50-off-resets-flash-sale/",
     "prop_firm": "Lucid Trading",
     "prop_firm_slug": "lucid-trading",
-    "standing_code": "PFD",
-    "standing_discount": "30%",
-    "activation_link": "https://propfirmdiscount.com/go/lucidtrading",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/lucid-trading/",
-    "code": "PFD",
-    "code_state": "standing"
+    "standing_code": null,
+    "standing_discount": null,
+    "activation_link": "",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/lucid-trading/"
   },
   {
     "deal_id": 11083,
-    "title": "End of Summer Offer: 40% Off LucidTest and 35% Off Direct Accounts (code PFD)",
+    "title": "End of Summer Offer: 40% Off LucidTest and 35% Off Direct Accounts",
     "offer_type": "coupon",
     "discount_value": "40%",
     "scope": [
@@ -454,16 +414,14 @@
     "post_url": "https://propfirmdiscount.com/deals/lucid-trading/lucid-trading-end-of-summer-sale/",
     "prop_firm": "Lucid Trading",
     "prop_firm_slug": "lucid-trading",
-    "standing_code": "PFD",
-    "standing_discount": "30%",
-    "activation_link": "https://propfirmdiscount.com/go/lucidtrading",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/lucid-trading/",
-    "code": "PFD",
-    "code_state": "standing"
+    "standing_code": null,
+    "standing_discount": null,
+    "activation_link": "",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/lucid-trading/"
   },
   {
     "deal_id": 11082,
-    "title": "Lucid Trading Offer: 40% Off LucidTest and 35% Off LucidDirect (code PFD)",
+    "title": "Lucid Trading Offer: 40% Off LucidTest and 35% Off LucidDirect",
     "offer_type": "coupon",
     "discount_value": "40%",
     "scope": [
@@ -476,16 +434,14 @@
     "post_url": "https://propfirmdiscount.com/deals/lucid-trading/lucid-trading-promotion-40-percent-off-lucidtest/",
     "prop_firm": "Lucid Trading",
     "prop_firm_slug": "lucid-trading",
-    "standing_code": "PFD",
-    "standing_discount": "30%",
-    "activation_link": "https://propfirmdiscount.com/go/lucidtrading",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/lucid-trading/",
-    "code": "PFD",
-    "code_state": "standing"
+    "standing_code": null,
+    "standing_discount": null,
+    "activation_link": "",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/lucid-trading/"
   },
   {
     "deal_id": 11081,
-    "title": "50% Off Evaluation and Direct Accounts: $50K Starts at $77 (code PFD)",
+    "title": "50% Off Evaluation and Direct Accounts: $50K Starts at $77",
     "offer_type": "coupon",
     "discount_value": "50%",
     "scope": [
@@ -498,16 +454,14 @@
     "post_url": "https://propfirmdiscount.com/deals/lucid-trading/lucid-trading-50-percent-off-direct-and-test-accounts/",
     "prop_firm": "Lucid Trading",
     "prop_firm_slug": "lucid-trading",
-    "standing_code": "PFD",
-    "standing_discount": "30%",
-    "activation_link": "https://propfirmdiscount.com/go/lucidtrading",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/lucid-trading/",
-    "code": "PFD",
-    "code_state": "standing"
+    "standing_code": null,
+    "standing_discount": null,
+    "activation_link": "",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/lucid-trading/"
   },
   {
     "deal_id": 11080,
-    "title": "Direct Funding Accounts Reduced to $293 and $419 (code PFD)",
+    "title": "Direct Funding Accounts Reduced to $293 and $419",
     "offer_type": "coupon",
     "discount_value": "40%",
     "scope": [
@@ -520,16 +474,14 @@
     "post_url": "https://propfirmdiscount.com/deals/lucid-trading/lucid-trading-luciddirect-discount/",
     "prop_firm": "Lucid Trading",
     "prop_firm_slug": "lucid-trading",
-    "standing_code": "PFD",
-    "standing_discount": "30%",
-    "activation_link": "https://propfirmdiscount.com/go/lucidtrading",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/lucid-trading/",
-    "code": "PFD",
-    "code_state": "standing"
+    "standing_code": null,
+    "standing_discount": null,
+    "activation_link": "",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/lucid-trading/"
   },
   {
     "deal_id": 11079,
-    "title": "Save 40% on Lucid Trading Accounts with $50K Model for $93 (code PFD)",
+    "title": "Save 40% on Lucid Trading Accounts with $50K Model for $93",
     "offer_type": "coupon",
     "discount_value": "40%",
     "scope": [
@@ -542,11 +494,9 @@
     "post_url": "https://propfirmdiscount.com/deals/lucid-trading/lucid-trading-40-percent-off-june/",
     "prop_firm": "Lucid Trading",
     "prop_firm_slug": "lucid-trading",
-    "standing_code": "PFD",
-    "standing_discount": "30%",
-    "activation_link": "https://propfirmdiscount.com/go/lucidtrading",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/lucid-trading/",
-    "code": "PFD",
-    "code_state": "standing"
+    "standing_code": null,
+    "standing_discount": null,
+    "activation_link": "",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/lucid-trading/"
   }
 ]
